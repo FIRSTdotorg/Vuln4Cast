@@ -12,8 +12,10 @@ git clone https://github.com/FIRSTdotorg/Vuln4Cast.git
 cd Vuln4Cast
 pip install -r requirements.txt
 ```
+Request an API key from NIST to allow the fetcher to get efficient access to all the CVEs: <a target="_blank" href="https://nvd.nist.gov/developers/request-an-api-key">https://nvd.nist.gov/developers/request-an-api-key</a>
+You will need to request and activate an API key, and configure this in a file `config.py`.
 
-Before running the analysis, you will need to run the code to fetch NVD data, see `NVDDataFetch-V1.ipynb`. This builds directory structures, fetches data from NVD (and CVE), and unpacks that data into formats that are easier to work with. This will take a few minutes depending on your network.
+Once the API key is set in `config.py`, you can run NVDDataFetch-V4.ipynb. This builds directory structures, fetches data from NVD (and CVE), and unpacks that data into formats that are easier to work with. This will take a few minutes depending on your network.
 
 [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/FIRSTdotorg/Vuln4Cast/HEAD)
 <a target="_blank" href="https://colab.research.google.com/github/FIRSTdotorg/Vuln4Cast">
